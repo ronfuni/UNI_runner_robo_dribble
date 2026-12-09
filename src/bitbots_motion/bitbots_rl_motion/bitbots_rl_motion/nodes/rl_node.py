@@ -63,7 +63,6 @@ class RLNode(Node, ABC):
 
     def _timer_callback(self):
         # Check whether all subscribers received at least one message
-
         sensors_ready, missing_handler = self._all_sensors_ready()
         if not sensors_ready:
             self.get_logger().warning(

@@ -351,4 +351,5 @@
     "[toml]": {
         "editor.defaultFormatter": "tamasfe.even-better-toml"
     },
+    "python-envs.defaultEnvManager": "ms-python.python:system",
 }
